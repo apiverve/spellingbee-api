@@ -1,6 +1,6 @@
 name: apiverve_spellingbee
 description: "Spelling Bee Generator creates word puzzles with 7 letters where players form words using a required center letter."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/spellingbee?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/spellingbee-api/tree/main/dart
 
